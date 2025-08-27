@@ -1,0 +1,8 @@
+streamlit==1.36.0
+openai>=1.30.0
+chromadb>=0.5.5
+python-dotenv>=1.0.1
+tiktoken>=0.7.0
+pydantic>=2.7.4
+pyttsx3>=2.90
+audio-recorder-streamlit>=0.0.8

@@ -1,0 +1,62 @@
+[
+  {
+    "title": "1984",
+    "themes": ["freedom", "social control", "dystopia", "surveillance"],
+    "summary": "A dystopian society ruled by Big Brother. Winston Smith struggles to keep his individuality and truth under a totalitarian regime."
+  },
+  {
+    "title": "The Hobbit",
+    "themes": ["adventure", "friendship", "courage", "fantasy"],
+    "summary": "Bilbo Baggins joins thirteen dwarves to reclaim their treasure from the dragon Smaug, discovering his inner courage."
+  },
+  {
+    "title": "To Kill a Mockingbird",
+    "themes": ["justice", "racism", "morality", "family"],
+    "summary": "In 1930s Alabama, lawyer Atticus Finch defends a man wrongly accused, seen through the eyes of his daughter Scout."
+  },
+  {
+    "title": "Pride and Prejudice",
+    "themes": ["love", "social class", "family", "satire"],
+    "summary": "Elizabeth Bennet and Mr. Darcy learn to overcome pride and prejudice in a story about manners and marriage."
+  },
+  {
+    "title": "The Catcher in the Rye",
+    "themes": ["alienation", "coming-of-age", "identity"],
+    "summary": "Holden Caulfield recounts chaotic days in New York, confronting the hypocrisy of adulthood while seeking meaning."
+  },
+  {
+    "title": "Brave New World",
+    "themes": ["technology", "social control", "conformity", "artificial happiness"],
+    "summary": "A seemingly perfect society maintained by genetic engineering hides a profound loss of freedom and humanity."
+  },
+  {
+    "title": "Fahrenheit 451",
+    "themes": ["censorship", "knowledge", "rebellion"],
+    "summary": "In a future where books are burned, fireman Montag starts to question everything and seeks meaning beyond screens."
+  },
+  {
+    "title": "The Name of the Wind",
+    "themes": ["magic", "music", "identity", "adventure"],
+    "summary": "Kvothe tells his life: child prodigy, University student, gifted musician, and seeker of truth about the Chandrian."
+  },
+  {
+    "title": "The Lord of the Rings",
+    "themes": ["friendship", "sacrifice", "good vs evil", "epic fantasy"],
+    "summary": "A ring of power threatens the world; a fellowship embarks on a perilous quest to destroy it in Mount Doom."
+  },
+  {
+    "title": "The Book Thief",
+    "themes": ["war", "power of words", "family", "loss"],
+    "summary": "In Nazi Germany, Liesel steals books and shares them with neighbors and a hidden Jewish man; Death narrates."
+  },
+  {
+    "title": "Dune",
+    "themes": ["ecology", "politics", "messianism", "power"],
+    "summary": "On desert planet Arrakis, Paul Atreides navigates intrigue, prophecy, and precious resources to fulfill his destiny."
+  },
+  {
+    "title": "The Alchemist",
+    "themes": ["journey", "destiny", "self-discovery", "spirituality"],
+    "summary": "The shepherd Santiago seeks a treasure and learns the real treasure is the journey and who he becomes."
+  }
+]

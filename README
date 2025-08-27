@@ -1,0 +1,39 @@
+# Smart Librarian Chatbot
+
+A conversational book recommendation assistant powered by RAG, OpenAI, and Streamlit.
+
+## Features
+
+- Book recommendations using Retrieval-Augmented Generation (RAG)
+- Voice input and text-to-speech (TTS) output
+- Book cover illustration generation
+- Moderation and topic guardrails
+
+## Requirements
+
+- Python 3.9+
+- [pip](https://pip.pypa.io/)
+- OpenAI API key
+
+## Installation
+
+1. **Clone the repository:**
+   ```sh
+   git clone https://github.com/Delia37/Chatbot_smart_librarian
+   cd your-repo/Chatbot
+
+2. **Install dependencies:**
+   ```sh
+   pip install -r requirements.txt
+
+3. **Set up environment variables:**
+    Create a `.env` file in the project root and add your OpenAI API key:
+          set OPENAI_API_KEY=your-api-key-here
+    On macOS/Linux:
+          export OPENAI_API_KEY=your-api-key-here
+
+4. **Run the application:**
+    ```sh
+    streamlit run app.py
+    ```
+    The app will open in your browser at http://localhost:8501.
